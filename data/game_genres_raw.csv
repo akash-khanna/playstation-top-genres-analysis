@@ -1,0 +1,313 @@
+game,genres,game_lower
+Death Stranding 2: On The Beach,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",death stranding 2: on the beach
+Grand Theft Auto V,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",grand theft auto v
+Elden Ring Nightreign,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",elden ring nightreign
+Rematch,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",rematch
+Forza Horizon 5,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}]",forza horizon 5
+Call of Duty: Black Ops 6,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",call of duty: black ops 6
+EA SPORTS FC 25,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ea sports fc 25
+Minecraft,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}]",minecraft
+Clair Obscur: Expedition 33,"[{""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",clair obscur: expedition 33
+MLB The Show 25,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",mlb the show 25
+Five Nights at Freddy’s: Secret of the Mimic,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",five nights at freddy’s: secret of the mimic
+Deltarune,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",deltarune
+Resident Evil Village,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",resident evil village
+The Elder Scrolls IV: Oblivion Remastered,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",the elder scrolls iv: oblivion remastered
+Mortal Kombat 1,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",mortal kombat 1
+Phasmophobia,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",phasmophobia
+NBA 2K25,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k25
+Rooftops & Alleys: The Parkour Game,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}]",rooftops & alleys: the parkour game
+Cyberpunk 2077,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",cyberpunk 2077
+Mortal Kombat 11,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",mortal kombat 11
+F1 25,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",f1 25
+It Takes Two,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",it takes two
+The Witcher 3: Wild Hunt,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",the witcher 3: wild hunt
+Split Fiction,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",split fiction
+Lies of P,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",lies of p
+DOOM: The Dark Ages,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",doom: the dark ages
+EA SPORTS Madden NFL 25,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ea sports madden nfl 25
+Helldivers 2,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",helldivers 2
+RoadCraft,[],roadcraft
+The Last of Us Part II Remastered,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the last of us part ii remastered
+The Precinct,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",the precinct
+Assassin’s Creed Shadows,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",assassin’s creed shadows
+Age of Empires II: Definitive Edition,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}]",age of empires ii: definitive edition
+Indiana Jones and the Great Circle,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",indiana jones and the great circle
+The Crew Motorfest,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}]",the crew motorfest
+Devil May Cry 5 Special Edition,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",devil may cry 5 special edition
+Days Gone Remastered,"[{""id"": 19, ""name"": ""Family"", ""slug"": ""family""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",days gone remastered
+EA SPORTS College Football 25,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ea sports college football 25
+WWE 2K25,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",wwe 2k25
+PGA TOUR 2K25,"[{""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",pga tour 2k25
+Hogwarts Legacy,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",hogwarts legacy
+Lords of the Fallen,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",lords of the fallen
+The First Berserker: Khazan,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the first berserker: khazan
+Monster Hunter Wilds,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",monster hunter wilds
+Tom Clancy’S Rainbow Six Siege,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",tom clancy’s rainbow six siege
+BLEACH Rebirth of Souls,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",bleach rebirth of souls
+Deadside,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",deadside
+Gran Turismo 7,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}]",gran turismo 7
+Kingdom Come: Deliverance II,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",kingdom come: deliverance ii
+Sid Meier’s Civilization VII,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",sid meier’s civilization vii
+Arma Reforger,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}]",arma reforger
+Party Animals,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",party animals
+Sea of Thieves,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sea of thieves
+F1 24,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",f1 24
+Tomb Raider IV-VI Remastered,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 7, ""name"": ""Puzzle"", ""slug"": ""puzzle""}]",tomb raider iv-vi remastered
+Poppy Playtime: Chapter 2,"[{""id"": 7, ""name"": ""Puzzle"", ""slug"": ""puzzle""}]",poppy playtime: chapter 2
+Star Wars Jedi: Survivor,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",star wars jedi: survivor
+Poppy Playtime: Chapter 1,"[{""id"": 7, ""name"": ""Puzzle"", ""slug"": ""puzzle""}]",poppy playtime: chapter 1
+Dynasty Warriors: Origins,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dynasty warriors: origins
+Astro Bot,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",astro bot
+NINJA GAIDEN 2 Black,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",ninja gaiden 2 black
+Marvel’s Spider-Man 2,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",marvel’s spider-man 2
+NHL 25,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nhl 25
+UFC 5,"[{""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ufc 5
+Palworld,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",palworld
+Hell Let Loose,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",hell let loose
+Among Us,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",among us
+Raft,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",raft
+Need For Speed Unbound,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}]",need for speed unbound
+Farming Simulator 25,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",farming simulator 25
+Dragon Age: The Veilguard,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dragon age: the veilguard
+DRAGON BALL: Sparking! ZERO,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",dragon ball: sparking! zero
+Undisputed,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",undisputed
+God of War Ragnarök,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",god of war ragnarök
+Planet Coaster 2,[],planet coaster 2
+Baldur’s Gate 3,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",baldur’s gate 3
+Resident Evil 4,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",resident evil 4
+Silent Hill 2,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",silent hill 2
+Metaphor: ReFantazio,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",metaphor: refantazio
+Sonic X Shadow Generations,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sonic x shadow generations
+"Warhammer 40,000: Space Marine 2","[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]","warhammer 40,000: space marine 2"
+Black Myth: Wukong,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",black myth: wukong
+New World: Aeternum,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",new world: aeternum
+Horizon Zero Dawn Remastered,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",horizon zero dawn remastered
+Star Wars Outlaws,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",star wars outlaws
+Call of Duty: Modern Warfare III,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",call of duty: modern warfare iii
+The Casting of Frank Stone,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",the casting of frank stone
+Vampire Survivors,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",vampire survivors
+LOLLIPOP CHAINSAW RePOP,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",lollipop chainsaw repop
+Test Drive Unlimited Solar Crown,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",test drive unlimited solar crown
+Elden Ring,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",elden ring
+No Man’s Sky,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}]",no man’s sky
+WWE 2K24,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",wwe 2k24
+Ghost of Tsushima DIRECTOR’S CUT,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",ghost of tsushima director’s cut
+MLB The Show 24,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",mlb the show 24
+Assassin’s Creed Mirage,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",assassin’s creed mirage
+Thank Goodness You’re Here!,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 7, ""name"": ""Puzzle"", ""slug"": ""puzzle""}, {""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}]",thank goodness you’re here!
+Cat Quest III,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",cat quest iii
+NBA 2K24,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k24
+EA SPORTS FC 24,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ea sports fc 24
+TEKKEN 8,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",tekken 8
+F1 Manager 2024,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",f1 manager 2024
+Nobody Wants to Die,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",nobody wants to die
+Avatar: Frontiers of Pandora,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",avatar: frontiers of pandora
+V Rising,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",v rising
+Madden NFL 24,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",madden nfl 24
+Killer Klowns From Outer Space: The Game,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",killer klowns from outer space: the game
+Sly Cooper and the Thievius Raccoonus,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sly cooper and the thievius raccoonus
+Stellar Blade,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",stellar blade
+Fallout 4,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",fallout 4
+Who’s Your Daddy?!,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",who’s your daddy?!
+Grounded,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",grounded
+Another Crab’s Treasure,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",another crab’s treasure
+NHL 24,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nhl 24
+Rise of the Ronin,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",rise of the ronin
+TopSpin 2K25,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",topspin 2k25
+Assassin’s Creed Valhalla,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",assassin’s creed valhalla
+Dragon’s Dogma 2,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dragon’s dogma 2
+Sker Ritual,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sker ritual
+ARK: Survival Ascended,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}]",ark: survival ascended
+STAR WARS Battlefront Classic Collection,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",star wars battlefront classic collection
+Final Fantasy Vii Rebirth,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",final fantasy vii rebirth
+The Outlast Trials,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the outlast trials
+South Park: Snow Day!,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",south park: snow day!
+Planet Zoo,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",planet zoo
+Suicide Squad: Kill the Justice League,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",suicide squad: kill the justice league
+Skull And Bones,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",skull and bones
+Persona 3 Reload,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",persona 3 reload
+Tomb Raider I-III Remastered Starring Lara Croft,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",tomb raider i-iii remastered starring lara croft
+Jujutsu Kaisen Cursed Clash,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",jujutsu kaisen cursed clash
+Pacific Drive,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",pacific drive
+Like a Dragon: Infinite Wealth,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",like a dragon: infinite wealth
+Granblue Fantasy: Relink,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",granblue fantasy: relink
+Prince of Persia The Lost Crown,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",prince of persia the lost crown
+The Last of Us Part II,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the last of us part ii
+Alan Wake 2,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",alan wake 2
+F1 23,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",f1 23
+NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",naruto x boruto ultimate ninja storm connections
+Final Fantasy Xvi,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",final fantasy xvi
+RoboCop: Rogue City,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",robocop: rogue city
+METAL GEAR SOLID: MASTER COLLECTION Vol.1,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",metal gear solid: master collection vol.1
+Payday 3,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",payday 3
+The Texas Chain Saw Massacre,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the texas chain saw massacre
+Armored Core Vi Fires Of Rubicon,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",armored core vi fires of rubicon
+Marvel’s Avengers,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",marvel’s avengers
+Call of Duty: Modern Warfare II,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}]",call of duty: modern warfare ii
+Marvel’s Spider-Man: Miles Morales,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",marvel’s spider-man: miles morales
+Marvel’s Spider-Man Remastered,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",marvel’s spider-man remastered
+Remnant II,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",remnant ii
+FIFA 23,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}]",fifa 23
+MLB The Show 23,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",mlb the show 23
+High On Life,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",high on life
+Atlas Fallen,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",atlas fallen
+Football Manager 2023,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",football manager 2023
+Diablo IV,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",diablo iv
+NBA 2K23,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k23
+PGA TOUR 2K23,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",pga tour 2k23
+Street Fighter 6,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",street fighter 6
+WWE 2K23,"[{""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",wwe 2k23
+Gotham Knights,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",gotham knights
+Dead Island 2,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",dead island 2
+Marvel’s Spider-Man,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",marvel’s spider-man
+AEW: Fight Forever,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",aew: fight forever
+Madden NFL 23,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",madden nfl 23
+NHL 23,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nhl 23
+Resident Evil 3,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",resident evil 3
+Far Cry 6,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",far cry 6
+Alan Wake Remastered,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",alan wake remastered
+Space Engineers,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",space engineers
+AFL 23,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",afl 23
+Diablo II: Resurrected,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",diablo ii: resurrected
+EA SPORTS PGA TOUR,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",ea sports pga tour
+Dredge,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dredge
+The Last of Us Part I,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the last of us part i
+Watch Dogs: Legion,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",watch dogs: legion
+Wo Long: Fallen Dynasty,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",wo long: fallen dynasty
+Star Wars Jedi: Fallen Order,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",star wars jedi: fallen order
+Dragon Ball Z: Kakarot,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dragon ball z: kakarot
+Monster Hunter Rise,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",monster hunter rise
+F1 22,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",f1 22
+Anno 1800,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",anno 1800
+Dead Space,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",dead space
+Atomic Heart,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",atomic heart
+Wild Hearts,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",wild hearts
+WWE 2K22,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",wwe 2k22
+Like a Dragon: Ishin!,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",like a dragon: ishin!
+Forspoken,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",forspoken
+Ghost of Tsushima,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",ghost of tsushima
+Ratchet & Clank: Rift Apart,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",ratchet & clank: rift apart
+One Piece Odyssey,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",one piece odyssey
+Kena: Bridge of Spirits,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",kena: bridge of spirits
+The Callisto Protocol,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the callisto protocol
+Crisis Core –Final Fantasy Vii– Reunion,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",crisis core –final fantasy vii– reunion
+Marvel’s Midnight Suns,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",marvel’s midnight suns
+Sonic Frontiers,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sonic frontiers
+Goat Simulator 3,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",goat simulator 3
+Horizon Forbidden West,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",horizon forbidden west
+Evil West,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",evil west
+Police Simulator: Patrol Officers,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",police simulator: patrol officers
+The Dark Pictures Anthology: The Devil In Me,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the dark pictures anthology: the devil in me
+A Plague Tale: Requiem,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",a plague tale: requiem
+Mount & Blade II: Bannerlord,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",mount & blade ii: bannerlord
+Star Ocean The Divine Force,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",star ocean the divine force
+Stray,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 7, ""name"": ""Puzzle"", ""slug"": ""puzzle""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}]",stray
+Medieval Dynasty,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",medieval dynasty
+Resident Evil 2,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",resident evil 2
+Disney Dreamlight Valley,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",disney dreamlight valley
+Saints Row 5,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",saints row 5
+JoJo’s Bizarre Adventure: All Star Battle R,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",jojo’s bizarre adventure: all star battle r
+Cult of the Lamb,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",cult of the lamb
+Valkyrie Elysium,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",valkyrie elysium
+Teenage Mutant Ninja Turtles Collection,"[{""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",teenage mutant ninja turtles collection
+Steelrising,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",steelrising
+Destroy All Humans! 2 – Reprobed,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",destroy all humans! 2 – reprobed
+Construction Simulator,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",construction simulator
+F1 Manager 2022,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",f1 manager 2022
+Riders Republic,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",riders republic
+Saints Row,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",saints row
+MLB The Show 22,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",mlb the show 22
+Rollerdrome,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",rollerdrome
+Thymesia,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",thymesia
+Way of the Hunter,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",way of the hunter
+The Elder Scrolls V: Skyrim Special Edition,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",the elder scrolls v: skyrim special edition
+Soul Hackers 2,"[{""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",soul hackers 2
+Inscryption,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",inscryption
+FIFA 22,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",fifa 22
+Little Nightmares 2,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",little nightmares 2
+NBA 2K22,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k22
+The Quarry,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the quarry
+Call of Duty: Vanguard,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}]",call of duty: vanguard
+Dead by Daylight,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",dead by daylight
+LEGO Star Wars: The Skywalker Saga,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",lego star wars: the skywalker saga
+Sifu,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",sifu
+Devil May Cry 5,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",devil may cry 5
+The Dark Pictures Anthology: House of Ashes,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",the dark pictures anthology: house of ashes
+Jurassic World Evolution 2,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",jurassic world evolution 2
+Sonic Origins,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sonic origins
+Sniper Elite 5,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sniper elite 5
+DNF Duel,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",dnf duel
+Metro Exodus,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",metro exodus
+Battlefield 2042,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",battlefield 2042
+Evil Dead: The Game,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",evil dead: the game
+Ghostwire: Tokyo,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",ghostwire: tokyo
+Salt and Sacrifice,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",salt and sacrifice
+Trek To Yomi,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",trek to yomi
+The Stanley Parable: Ultra Deluxe,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",the stanley parable: ultra deluxe
+Tiny Tina’s Wonderlands,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",tiny tina’s wonderlands
+NHL 22,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nhl 22
+Madden NFL 22,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",madden nfl 22
+The Elder Scrolls Online,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",the elder scrolls online
+F1 2021,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",f1 2021
+Stranger Of Paradise Final Fantasy Origin,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",stranger of paradise final fantasy origin
+Dying Light 2,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dying light 2
+Five Nights at Freddy’s: Security Breach,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",five nights at freddy’s: security breach
+The King Of Fighters Xv,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",the king of fighters xv
+Tom Clancy’s Rainbow Six Extraction,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",tom clancy’s rainbow six extraction
+Demon’s Souls,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",demon’s souls
+UNCHARTED: Legacy of Thieves Collection,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",uncharted: legacy of thieves collection
+Hitman 3,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",hitman 3
+Returnal,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",returnal
+Marvel’s Guardians of the Galaxy,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",marvel’s guardians of the galaxy
+Deathloop,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",deathloop
+Back 4 Blood,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",back 4 blood
+Knea: Bridge of Spirits,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",knea: bridge of spirits
+Farming Simulator 22,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}]",farming simulator 22
+Grand Theft Auto: The Trilogy – The Definitive Edition,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",grand theft auto: the trilogy – the definitive edition
+DOOM Eternal,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",doom eternal
+Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",demon slayer -kimetsu no yaiba- the hinokami chronicles
+Nickelodeon All-Star Brawl,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",nickelodeon all-star brawl
+Hot Wheels Unleashed,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}]",hot wheels unleashed
+Call of Duty: Black Ops Cold War,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",call of duty: black ops cold war
+Rainbow Six Siege,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",rainbow six siege
+Tales of Arise,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",tales of arise
+Death Stranding Director’S Cut,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",death stranding director’s cut
+Life is Strange: True Colors,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",life is strange: true colors
+Aliens: Fireteam Elite,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",aliens: fireteam elite
+Hades,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",hades
+MLB The Show 21,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",mlb the show 21
+Tribes of Midgard,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",tribes of midgard
+FIFA 21,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",fifa 21
+Scarlet Nexus,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",scarlet nexus
+NBA 2K21 Next Generation,"[{""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k21 next generation
+Chivalry 2,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",chivalry 2
+FINAL FANTASY XIV Online,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",final fantasy xiv online
+Control: Ultimate Edition,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",control: ultimate edition
+WRC 9 FIA World Rally Championship,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",wrc 9 fia world rally championship
+Guilty Gear -Strive-,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 6, ""name"": ""Fighting"", ""slug"": ""fighting""}]",guilty gear -strive-
+Dark Alliance,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",dark alliance
+Final Fantasy Vii Remake Intergrade,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",final fantasy vii remake intergrade
+Necromunda: Hired Gun,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",necromunda: hired gun
+Subnautica: Below Zero,"[{""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}]",subnautica: below zero
+Hood: Outlaws & Legends,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",hood: outlaws & legends
+Outriders,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",outriders
+Tony Hawk’s Pro Skater 1 + 2,"[{""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",tony hawk’s pro skater 1 + 2
+Madden NFL 21,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}, {""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",madden nfl 21
+Sackboy: A Big Adventure,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",sackboy: a big adventure
+Judgment,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",judgment
+Immortals Fenyx Rising,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",immortals fenyx rising
+Crash Bandicoot 4: It’s About Time,"[{""id"": 83, ""name"": ""Platformer"", ""slug"": ""platformer""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",crash bandicoot 4: it’s about time
+Mortal Shell: Enhanced Edition,"[{""id"": 40, ""name"": ""Casual"", ""slug"": ""casual""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",mortal shell: enhanced edition
+NBA 2K21,"[{""id"": 14, ""name"": ""Simulation"", ""slug"": ""simulation""}, {""id"": 15, ""name"": ""Sports"", ""slug"": ""sports""}]",nba 2k21
+Disco Elysium – The Final Cut,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",disco elysium – the final cut
+Borderlands 3,"[{""id"": 2, ""name"": ""Shooter"", ""slug"": ""shooter""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",borderlands 3
+Godfall,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",godfall
+Dirt 5,"[{""id"": 1, ""name"": ""Racing"", ""slug"": ""racing""}, {""id"": 11, ""name"": ""Arcade"", ""slug"": ""arcade""}]",dirt 5
+Dead by Daylight: Special Edition,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}]",dead by daylight: special edition
+Yakuza: Like a Dragon,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",yakuza: like a dragon
+vYakuza: Like a Dragon,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",vyakuza: like a dragon
+Nioh 2 Remastered – The Complete Edition,"[{""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",nioh 2 remastered – the complete edition
+Werewolf: The Apocalypse – Earthblood,"[{""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 4, ""name"": ""Action"", ""slug"": ""action""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}]",werewolf: the apocalypse – earthblood
+Temtem,"[{""id"": 59, ""name"": ""Massively Multiplayer"", ""slug"": ""massively-multiplayer""}, {""id"": 3, ""name"": ""Adventure"", ""slug"": ""adventure""}, {""id"": 5, ""name"": ""RPG"", ""slug"": ""role-playing-games-rpg""}, {""id"": 51, ""name"": ""Indie"", ""slug"": ""indie""}]",temtem
+Planet Coaster: Console Edition,"[{""id"": 10, ""name"": ""Strategy"", ""slug"": ""strategy""}]",planet coaster: console edition
